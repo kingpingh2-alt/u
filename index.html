@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GreenDrive EV Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>⚡ EV Savings Calculator</h1>
+
+  <div class="card">
+    <input type="number" id="km" placeholder="Daily KM Driven">
+    <input type="number" id="petrol" placeholder="Petrol Price (₹/L)">
+    <input type="number" id="electric" placeholder="Electricity Cost (₹/kWh)">
+    <input type="number" id="mileage" placeholder="Car Mileage (km/L)">
+
+    <button id="calcBtn">Calculate Savings</button>
+  </div>
+
+  <div class="result-card" id="resultCard">
+    <h2>💰 Results</h2>
+    <p id="petrolRes"></p>
+    <p id="evRes"></p>
+    <h3 id="saveRes"></h3>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
